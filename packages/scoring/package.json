@@ -1,0 +1,10 @@
+{
+  "name": "@mb/scoring",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Pure scoring and ranking rules: accuracy first, total time as tiebreaker.",
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}
