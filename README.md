@@ -1,6 +1,21 @@
-# Family Maths Battle
+# 🧮 Maths Battle
 
-A mobile-friendly Progressive Web App for family maths practice and, in later phases, family maths battles. Content targets UK 11+ preparation.
+### Interactive Mathematics Learning | TypeScript | Progressive Web App
+
+Maths Battle is a mobile-friendly Progressive Web App (PWA)
+designed to make mathematics practice engaging and accessible
+for children and families.
+
+The application supports independent learning through
+interactive maths challenges, instant explanations,
+performance tracking and offline practice.
+
+The project also explores real-time multiplayer functionality
+to enable family members to compete across separate devices.
+
+Originally developed with UK 11+ mathematics preparation
+in mind, Maths Battle combines educational application
+development with modern web technologies.
 
 Specifications: [`.kiro/specs/family-maths-battle`](.kiro/specs/family-maths-battle/).
 
@@ -14,7 +29,7 @@ Specifications: [`.kiro/specs/family-maths-battle`](.kiro/specs/family-maths-bat
 | Local practice leaderboard (this device only) | Implemented (local) |
 | PWA install and offline practice | Implemented (local) |
 | Four fictional development profiles | Implemented (local) |
-| GitHub Pages deployment workflow | Ready, not yet published |
+| GitHub Pages deployment | Deployed via GitHub Pages |
 | Simulated multiplayer (mock) | Not started |
 | Real-time multiplayer across devices (Supabase) | Not started |
 | Server-validated ranked battle scores | Not started |
