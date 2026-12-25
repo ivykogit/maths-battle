@@ -2,6 +2,9 @@
 
 ### Interactive Mathematics Learning | TypeScript | Progressive Web App
 
+### 🎮 Play Maths Battle
+[🚀 Launch Maths Battle](https://ivykogit.github.io/maths-battle/)
+
 Maths Battle is a mobile-friendly Progressive Web App (PWA)
 designed to make mathematics practice engaging and accessible
 for children and families.
